@@ -57,4 +57,32 @@ describe('InstructionSets', () => {
 
         expect(isets.getCompilerInstructionSetHint('hppa-unknown-linux-gnu')).toBe('hppa');
     });
+
+    it('should recognize microblaze from compiler target string', () => {
+        const isets = new InstructionSets();
+
+        expect(isets.getCompilerInstructionSetHint('microblaze-xilinx-elf')).toBe('microblaze');
+    });
+
+    it('should recognize microblaze from compiler filepath', () => {
+        const isets = new InstructionSets();
+
+        expect(
+            isets.getCompilerInstructionSetHint(
+                false,
+                '/nix/store/example-microblaze-embedded-gcc/bin/microblaze-none-elf-g++',
+            ),
+        ).toBe('microblaze');
+    });
+
+    it('should recognize little-endian microblaze from compiler filepath', () => {
+        const isets = new InstructionSets();
+
+        expect(
+            isets.getCompilerInstructionSetHint(
+                false,
+                '/nix/store/example-microblazeel-embedded-gcc/bin/microblazeel-none-elf-g++',
+            ),
+        ).toBe('microblaze');
+    });
 });

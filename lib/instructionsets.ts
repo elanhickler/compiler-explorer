@@ -83,6 +83,10 @@ export class InstructionSets {
                 target: ['mips'],
                 path: ['/mips', '/mipsel-', '/mips64el-', '/mips64-', '/nanomips-'],
             },
+            microblaze: {
+                target: ['microblaze', 'microblazeel'],
+                path: ['/microblaze-', '/microblazeel-'],
+            },
             mrisc32: {
                 target: ['mrisc32'],
                 path: [],

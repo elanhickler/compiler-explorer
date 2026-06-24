@@ -87,6 +87,9 @@ const TEST_MATRIX: Record<PropertyKey, [string, string, string, string][]> = {
             'https://llvm.org/docs/LangRef.html#ret-instruction',
         ],
     ],
+    microblaze: [
+        ['add', 'Add', 'is placed into register rD', 'https://docs.amd.com/r/en-US/ug984-vivado-microblaze-ref/add'],
+    ],
     perl: [['ncmp', 'numeric comparison (&lt;=&gt;)', '<p>numeric comparison (&lt;=&gt;)</p>', '']],
     ptx: [
         [

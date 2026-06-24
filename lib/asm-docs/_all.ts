@@ -28,6 +28,7 @@ export {AvrDocumentationProvider} from './avr.js';
 export {EvmDocumentationProvider} from './evm.js';
 export {JavaDocumentationProvider} from './java.js';
 export {LLVMDocumentationProvider} from './llvm.js';
+export {MicroBlazeDocumentationProvider} from './microblaze.js';
 export {Mos6502DocumentationProvider} from './mos6502.js';
 export {PerlDocumentationProvider} from './perl.js';
 export {PowerDocumentationProvider} from './power.js';

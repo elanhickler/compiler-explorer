@@ -45,6 +45,7 @@ export const InstructionSetsList = [
     'loongarch',
     'm68k',
     'mips',
+    'microblaze',
     'mos6502',
     'mpy',
     'mrisc32',
